@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/samples/">
+    <Project Path="samples/AIEW.SampleApi/AIEW.SampleApi.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/AIEW.BuildingBlocks/AIEW.BuildingBlocks.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AIEW.BuildingBlocks.Tests/AIEW.BuildingBlocks.Tests.csproj" />
+  </Folder>
+</Solution>
