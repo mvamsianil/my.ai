@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AIEW.PromptEngineering/AIEW.PromptEngineering.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AIEW.PromptEngineering.Tests/AIEW.PromptEngineering.Tests.csproj" />
+  </Folder>
+</Solution>
