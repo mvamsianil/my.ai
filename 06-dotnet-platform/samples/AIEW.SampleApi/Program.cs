@@ -1,16 +1,23 @@
+using AIEW.BuildingBlocks.Exceptions;
 using AIEW.BuildingBlocks.Logging;
 using AIEW.BuildingBlocks.Telemetry;
 using AIEW.BuildingBlocks.Resilience;
 
 var builder = WebApplication.CreateBuilder(args);
+
 builder.Logging.AddAiewLogging();
+
 builder.Services.AddAiewObservability("AIEW.SampleApi");
+builder.Services.AddExceptionHandler<GlobalExceptionHandler>();
+builder.Services.AddProblemDetails();
 
 builder.Services
-    .AddHttpClient("AIEW.ResilientClient")
+    .AddHttpClient("MyResilientClient")
     .AddAiewStandardResilience();
 
 var app = builder.Build();
+
+app.UseExceptionHandler();
 
 // Register correlation ID middleware
 app.UseMiddleware<CorrelationIdMiddleware>();
