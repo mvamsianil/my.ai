@@ -23,5 +23,5 @@
         "**/obj": true,
         "**/.vs": true
     },
-    "dotnet.defaultSolution": "disable"
+    "dotnet.defaultSolution": "06-dotnet-platform/AIEW.BuildingBlocks.slnx"
 }
